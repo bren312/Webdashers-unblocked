@@ -54,7 +54,7 @@
 - **GDPS** - In the future we may move to a GDPS system to become more of our own community but we will also keep Official GD Servers as an option.
 
 ### Come try out the WIP Web Dashers demo at:
-**[web-dashers.github.io](https://web-dashers.github.io/)**
+**[web-dashers.github.io](https://bren312.github.io/Webdashers-unblocked/)**
 
 <sub> Last updated: 12/3/2026
 
